@@ -1,4 +1,5 @@
 Welcome to the OpenARK wiki!
+
 Authored by Adam Chang, 2022.
 
 OpenARK is a C++ SDK for augmented reality applications.
